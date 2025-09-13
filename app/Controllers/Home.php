@@ -6,6 +6,13 @@ class Home extends BaseController
 {
     public function index(): string
     {
-        return view('welcome_message');
+        $data = [
+            'title' => '- Home'
+        ];
+
+        return view('header', $data) .
+            view('navbar') .
+            view('home') .
+            view('footer');
     }
 }
