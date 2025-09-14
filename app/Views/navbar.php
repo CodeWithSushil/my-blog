@@ -1,4 +1,4 @@
-  <nav class="navbar navbar-expand-lg navbar-light bg-light mb-4">
+  <nav class="navbar navbar-expand-md navbar-light bg-light mb-4">
       <div class="container">
         <a class="navbar-brand" href="/">My Blog</a>
         <button
@@ -17,7 +17,9 @@
             <li class="nav-item">
               <a class="nav-link active" aria-current="page" href="/">Home</a>
             </li>
-            <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+            </li>
             <li class="nav-item">
               <a class="nav-link" href="#">Contact</a>
             </li>

@@ -16,4 +16,10 @@ class Register extends BaseController
         return view('header', $data) .
             view('register');
     }
+
+    public function register()
+    {
+        echo '<pre>';
+        print_r($_POST);
+    }
 }
