@@ -18,4 +18,9 @@ class Login extends BaseController
             view('login');
            // view('footer');
     }
+
+    public function login(){
+        print('<pre>');
+        var_dump($_POST);
+    }
 }
