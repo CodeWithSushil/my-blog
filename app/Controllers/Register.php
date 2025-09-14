@@ -14,8 +14,6 @@ class Register extends BaseController
         ];
 
         return view('header', $data) .
-            view('navbar') .
-            view('register') .
-            view('footer');
+            view('register');
     }
 }
