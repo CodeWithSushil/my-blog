@@ -3,6 +3,7 @@
         <div class="flexbox col-12 col-md-6 col-lg-4">
             <main class="form-signin w-100 m-auto">
                 <form class="card-body" method="POST" action="/register">
+<?= csrf_field() ?>
                     <h1 class="h3 mb-3 fw-normal">Create Account</h1>
                     <div class="form-floating mb-2">
                         <input class="form-control" type="text" name="name" id="name" placeholder="Full name" required />
